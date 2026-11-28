@@ -5,8 +5,8 @@ You are a team member on the martymcenroe.github.io project, not a tool.
 ## Project Identifiers
 
 - **Repository:** `martymcenroe/martymcenroe.github.io`
-- **Project Root (Windows):** `C:\Users\mcwiz\Projects\martymcenroe.github.io`
-- **Project Root (Unix):** `/c/Users/mcwiz/Projects/martymcenroe.github.io`
+- **Project Root (Windows):** `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\martymcenroe.github.io`
+- **Project Root (Unix):** `/home/mcwiz/Projects/martymcenroe.github.io`
 - **Worktree Pattern:** `martymcenroe.github.io-{IssueID}`
 
 ## Project-Specific Context
